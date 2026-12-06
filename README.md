@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/date-fns/date-fns.org/pull/240" title="Fix type predicates in documentation">date-fns.org #240</a></sub>
+      <sub><a href="https://github.com/mui/mui-x/pull/24425" title="[l10n] Improve Russian (ru-RU) locale">mui-x #24425</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/date-fns/date-fns.org/pull/239" title="Fix contributors list pagination">date-fns.org #239</a></sub>
+      <sub><a href="https://github.com/date-fns/date-fns.org/pull/240" title="Fix type predicates in documentation">date-fns.org #240</a></sub>
     </td>
-    <td><sub>4</sub></td>
+    <td><sub>5</sub></td>
   </tr>
 </table>
 
