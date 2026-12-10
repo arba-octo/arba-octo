@@ -6,12 +6,12 @@
       <sub>Merged · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Amerged+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/toss/es-toolkit/pull/2220" title="fix[matchesProperty]: avoid false matches for undefined values">es-toolkit #2220</a></sub>
+      <sub><a href="https://github.com/faker-js/faker/pull/4320" title="fix(locale): use seven-digit postcodes for he">faker #4320</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/unovue/reka-ui/pull/3458" title="fix(Splitter): ignore non-primary mouse buttons when starting a resize">reka-ui #3458</a></sub>
+      <sub><a href="https://github.com/toss/es-toolkit/pull/2220" title="fix[matchesProperty]: avoid false matches for undefined values">es-toolkit #2220</a></sub>
     </td>
-    <td><sub>24</sub></td>
+    <td><sub>25</sub></td>
   </tr>
   <tr>
     <th scope="row">
