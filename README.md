@@ -6,22 +6,22 @@
       <sub>Merged · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Amerged+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/faker-js/faker/pull/4320" title="fix(locale): use seven-digit postcodes for he">faker #4320</a></sub>
+      <sub><a href="https://github.com/mui/mui-x/pull/24425" title="[l10n] Improve Russian (ru-RU) locale">mui-x #24425</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/toss/es-toolkit/pull/2220" title="fix[matchesProperty]: avoid false matches for undefined values">es-toolkit #2220</a></sub>
+      <sub><a href="https://github.com/faker-js/faker/pull/4320" title="fix(locale): use seven-digit postcodes for he">faker #4320</a></sub>
     </td>
-    <td><sub>25</sub></td>
+    <td><sub>26</sub></td>
   </tr>
   <tr>
     <th scope="row">
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/adaltas/node-csv/pull/579" title="fix(stream-transform): type the callback output as an array">node-csv #579</a></sub>
+      <sub><a href="https://github.com/gravity-ui/charts/pull/890" title="fix: don&#39;t dim the hovered treemap tile">charts #890</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/mui/mui-x/pull/24425" title="[l10n] Improve Russian (ru-RU) locale">mui-x #24425</a></sub>
+      <sub><a href="https://github.com/adaltas/node-csv/pull/579" title="fix(stream-transform): type the callback output as an array">node-csv #579</a></sub>
     </td>
     <td><sub>5</sub></td>
   </tr>
