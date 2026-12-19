@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/gravity-ui/charts/pull/895" title="fix(bar-x): preserve non-overlapping SVG labels">charts #895</a></sub>
+      <sub><a href="https://github.com/carbon-design-system/carbon/pull/24554" title="fix(select): prevent opening and value changes when readonly">carbon #24554</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/adaltas/node-csv/pull/579" title="fix(stream-transform): type the callback output as an array">node-csv #579</a></sub>
+      <sub><a href="https://github.com/date-fns/date-fns.org/pull/239" title="Fix contributors list pagination">date-fns.org #239</a></sub>
     </td>
-    <td><sub>5</sub></td>
+    <td><sub>6</sub></td>
   </tr>
 </table>
 
