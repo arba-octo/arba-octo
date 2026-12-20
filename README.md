@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/carbon-design-system/carbon/pull/24554" title="fix(select): prevent opening and value changes when readonly">carbon #24554</a></sub>
+      <sub><a href="https://github.com/mantinedev/mantine/pull/9656" title="[@mantine/hooks] use-list-state: Fix index type in apply and applyWhere">mantine #9656</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/date-fns/date-fns.org/pull/239" title="Fix contributors list pagination">date-fns.org #239</a></sub>
+      <sub><a href="https://github.com/carbon-design-system/carbon/pull/24554" title="fix(select): prevent opening and value changes when readonly">carbon #24554</a></sub>
     </td>
-    <td><sub>6</sub></td>
+    <td><sub>7</sub></td>
   </tr>
 </table>
 
