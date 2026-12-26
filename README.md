@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarba-octo+is%3Apublic+-user%3Aarba-octo+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/primer/react/pull/9213" title="fix(Stack): restore stretch alignment on wider screens">react #9213</a></sub>
+      <sub><a href="https://github.com/apache/echarts/pull/22090" title="fix(aria): apply series.maxCount to visible series">echarts #22090</a></sub>
     </td>
     <td>
       <sub><a href="https://github.com/carbon-design-system/carbon/pull/24554" title="fix(select): prevent opening and value changes when readonly">carbon #24554</a></sub>
     </td>
-    <td><sub>6</sub></td>
+    <td><sub>8</sub></td>
   </tr>
 </table>
 
